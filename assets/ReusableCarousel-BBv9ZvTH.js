@@ -1,1 +1,0 @@
-import{j as s}from"./index-BG2xuhzq.js";function o({items:a,className:r="",renderItem:l}){return s.jsx("section",{className:`reusable-carousel ${r}`.trim(),"aria-label":"Reusable Carousel",children:a.map(e=>s.jsx("article",{className:"carousel-slide",children:l(e)},e.id))})}export{o as R};
